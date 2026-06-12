@@ -111,7 +111,7 @@ Every JSON parse step has fallbacks. Unknown companies get AI-generated analysis
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/your-username/market-intel-agents.git
+git clone https://github.com/vermastha/market-intel-agents.git
 cd market-intel-agents
 pip install -r requirements.txt
 ```

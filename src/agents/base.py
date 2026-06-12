@@ -27,7 +27,7 @@ class BaseAgent:
         self.name = name
         self.system_prompt = system_prompt
         self.client = client
-        self.tools = tools or TOOL_DEFINITIONS
+        self.tools = tools if tools is not None else TOOL_DEFINITIONS
         self.model = model or self.MODEL
         self.max_tokens = max_tokens
         self._call_log: list[dict] = []

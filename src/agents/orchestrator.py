@@ -171,7 +171,7 @@ class OrchestratorAgent:
             agent = tasks_map.get(task["agent_type"])
             if agent is None:
                 return task["task_id"], f"No agent for type: {task['agent_type']}"
-            loop = asyncio.get_event_loop()
+            loop = asyncio.get_running_loop()
             result = await loop.run_in_executor(None, agent.run, task["query"])
             return task["agent_type"], result
 
